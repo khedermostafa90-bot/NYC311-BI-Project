@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.38010.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "NYC311_SSIS", "NYC311_SSIS.dtproj", "{D23A26B8-9FFE-A4D1-4E46-A3FFCFD105C4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D23A26B8-9FFE-A4D1-4E46-A3FFCFD105C4}.Development|Default.ActiveCfg = Development
+		{D23A26B8-9FFE-A4D1-4E46-A3FFCFD105C4}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F6F76D4B-3A94-4D51-BCD6-B3F8027BEAB2}
+	EndGlobalSection
+EndGlobal
